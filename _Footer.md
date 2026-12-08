@@ -1,0 +1,1 @@
+Diese Seiten werden automatisch aus [`docs/wiki`](https://github.com/vionyt/easyvzp/tree/main/docs/wiki) im Repository erzeugt. Änderungen bitte dort vornehmen – Bearbeitungen hier im Wiki werden überschrieben.
